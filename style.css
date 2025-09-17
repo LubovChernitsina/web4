@@ -1,0 +1,47 @@
+*{
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+}
+.card{
+    width: 300px;
+    background: white;
+    text-align: center;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 5px rgb(72, 71, 71);
+    transition: 1s;
+}
+.card:hover{
+    transform: scale(1.1);
+}
+img{
+    width: 100%;
+}
+h3{
+    font-size: 24px;
+}
+.price{
+    font-size: 26px;
+    color: black;
+    font-weight: bold;
+    margin-top: 10px;
+   margin-bottom: 10px;
+}
+button{
+    width: 100x;
+    height: 40px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+}
+.button-info{
+    background: linear-gradient(135deg, rgb(0, 179, 255),rgb(40, 187, 40));
+
+    color: white;
+}
+.price span{
+    color: brown;
+    text-decoration: line-through;
+}
